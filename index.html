@@ -6,324 +6,306 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="icon" type="image/x-icon" href="aya_icon.jpg">
   <link rel="stylesheet" type="text/css" href="app.css">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>  
   <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300&display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300&family=Poiret+One&display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
-
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300&family=Poiret+One&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
 </head>
- <script src="pagprincipal.js"></script>
 <body class="en">
+  <div id="age-gate" class="age-gate" role="dialog" aria-modal="true" aria-labelledby="age-gate-title">
+    <div class="age-gate-box">
+      <h2 id="age-gate-title">STOP RIGHT THERE!</h2>
+      <p>Are you 18 or older?</p>
+      <div class="age-gate-actions">
+        <button type="button" id="age-yes" class="age-btn age-yes">YES</button>
+        <button type="button" id="age-no" class="age-btn age-no">NO</button>
+      </div>
+    </div>
+  </div>
   <header>
-    <div class="cabeza" >
-      <a class="logo" href="https://ayacomics.net/"><img src="../IMAGES/logoongblanco.png"></a>
-    <h1>Aya Yany Comics</h1>
+    <div class="cabeza">
+      <a class="logo" href="https://ayacomics.net/"><img src="../IMAGES/logoongblanco.png" alt="Aya Yany Comics logo"></a>
+      <h1>Aya Yany Comics</h1>
     </div>
   </header>
+
   <nav>
     <div class="dropdown">
-    <a class="dropbtn"><img src="svg/suitcase.svg" alt="svg">PORTFOLIO<img src="svg/mas.svg" alt="svg"></a>
-    <div class="dropdown-content">
-      <a href="portfolio/PortfolioSFW">Safe portfolio</a>
-      <a href="portfolio/PortfolioNSFW">+18 portfolio</a>
-      <a href="portfolio/comics">+18 comic pages</a>
-    </div>
-  </div>
-    <a href="portfolio/priceList">
-     <img src="svg/comision.svg" alt="svg">COMMISSION INFO</a>
-     
-    <a href="https://twitter.com/Aya_Yany">
-        <img src="svg/twittersvg.svg" alt="svg">TWITTER</a>
-        <a href="about">
-      <img src="svg/person.svg" alt="svg">ABOUT & CONTACT</a>
-    <div class="dropdown">
-      <a class="dropbtn"><img src="svg/support.svg">SUPPORT<img src="svg/mas.svg" alt="svg"></a>
+      <a class="dropbtn"><img src="svg/suitcase.svg" alt="svg">PORTFOLIO<img src="svg/mas.svg" alt="svg"></a>
       <div class="dropdown-content">
-          <a href="https://www.patreon.com/ayayany"><img src="svg/patreon.svg">Patreon</a>
-          <a href="https://subscribestar.adult/ayayany"><img src="svg/ss_logomark.png">SuscribeStar</a>
-        </div>
-        </div>
-        <a href="https://ayayany.gumroad.com/">
-          <img src="../svg/tienda.svg" alt="svg">STORE</a>
-    <a href="faq">
-        <img src="../svg/question.svg" alt="svg">FAQ</a>
-  </nav>   
+        <a href="portfolio/PortfolioSFW">Safe portfolio</a>
+        <a href="portfolio/PortfolioNSFW">+18 portfolio</a>
+        <a href="portfolio/comics">+18 comic pages</a>
+      </div>
+    </div>
+    <a href="portfolio/priceList"><img src="svg/comision.svg" alt="svg">COMMISSION INFO</a>
+    <a href="https://twitter.com/Aya_Yany"><img src="svg/twittersvg.svg" alt="svg">TWITTER</a>
+    <a href="about"><img src="svg/person.svg" alt="svg">ABOUT &amp; CONTACT</a>
+    <div class="dropdown">
+      <a class="dropbtn"><img src="svg/support.svg" alt="svg">SUPPORT<img src="svg/mas.svg" alt="svg"></a>
+      <div class="dropdown-content">
+        <a href="https://www.patreon.com/ayayany"><img src="svg/patreon.svg" alt="Patreon">Patreon</a>
+        <a href="https://subscribestar.adult/ayayany"><img src="svg/ss_logomark.png" alt="SubscribeStar">SubscribeStar</a>
+      </div>
+    </div>
+    <a href="https://ayayany.gumroad.com/"><img src="svg/tienda.svg" alt="svg">STORE</a>
+    <a href="faq"><img src="svg/question.svg" alt="svg">FAQ</a>
+  </nav>
+
   <section class="frontal">
-<div class="barra">
-  <div id="lang" class="lang">
-    <button class="itemLang" data-lang="en">ENG</button>
-    <button class="itemLang" data-lang="es">ESP</button>
-  </div>
-  <div class="SafeTurn">
-    <a href="SFWVER/SFWfront">TURN OFF +18<br>CLICK HERE</a>
-  </div>
-</div>
-  
-<div id="new-comic-popup">
-  <img src="IMAGES/IMG_1305.jpeg" alt="">
-  <p>New MINI +18 available! </p>
-  <a href="MINICOMICS/minis">HERE</a>
-</div>  
-
-
-<div class="intro">
-    <div class="introcontainer">
-   <P>Hello everyone! <br><br>Welcome to my website, I'm Aya Yany,<br> manga artist for 14 years and counting.<br><br>
-    You have a lot to explore here! have fun!</P>
-    <div class="ComicBot">  
-      <a class="animate__animated animate__bounceInLeft"  id="myOwnWebcomics">MY OWN WEBCOMICS</a>
-      <a class="animate__animated animate__bounceInLeft" id="MiniComics">MY MINI COMICS HHH</a>
-      <a class="animate__animated animate__bounceInLeft" id="commissionedWebcomics">COMMISSIONED WEBCOMICS</a>
+    <div class="barra">
+      <div id="lang" class="lang">
+        <button type="button" class="itemLang" data-lang="en">ENG</button>
+        <button type="button" class="itemLang" data-lang="es">ESP</button>
+      </div>
+      <div class="SafeTurn">
+        <a href="SFWVER/SFWfront">TURN OFF +18<br>CLICK HERE</a>
+      </div>
     </div>
-<img src="ayacut.png" alt="">
+
+    <div id="new-comic-popup">
+      <img src="https://live.staticflickr.com/65535/54425674279_4dda2cd595_d.jpg" alt="New Mini +18 comic preview">
+      <p>New MINI +18 available!</p>
+      <a href="MINICOMICS/minis">HERE</a>
     </div>
-</div>
 
-<aside id="background">
-  <div class="slide0">slide0</div>
-  <div class="slide1">slide1</div>
-  <div class="slide2">slide2</div>
-  <div class="slide3">slide3</div>
-</aside>
-<img class="fondito" src="bg3.jpg">
-</section>
- <main class="Comics">
-    <div class="mywebcomics">
-       <h1>My own webcomics</h1>
-    <p>The Following comics in this section are made in my spare time and are totally <b>FREE</b>.
-    If you want to support me to make more, you can do it for <b>only 1 dollar monthly</b>
-    vía <a href="https://www.patreon.com/ayayany"><b>PATREON</b></a></p>
-       </div>
-
-
-  <div class="boxcomic">
-    <a href="MAKOTADAS/capitulos" class="box" id="comic1">
-      <div class="containercover"> 
-         <img src="IMAGES/1.png" alt="makotadas">
+    <div class="intro">
+      <div class="introcontainer">
+        <p>Hello everyone!<br><br>Welcome to my website, I'm Aya Yany,<br>manga artist for 15 years and counting.<br><br>You have a lot to explore here! have fun!</p>
+        <div class="ComicBot">
+          <a class="animate__animated animate__bounceInLeft" id="myOwnWebcomics" href="#my-webcomics">MY OWN WEBCOMICS</a>
+          <a class="animate__animated animate__bounceInLeft" id="MiniComics" href="#minis">MY MINI COMICS HHH</a>
+          <a class="animate__animated animate__bounceInLeft" id="commissionedWebcomics" href="#commissioned-works">COMMISSIONED WEBCOMICS</a>
+        </div>
+        <img src="ayacut.png" alt="Aya Yany">
       </div>
-
-      <div class="letras">
-        <h2>Makotadas(ESP)</h2>
-        <p data-section="text" data-value="p1">
-          A couple of broken hearts will find themselves in a very unusual situation.<br><br>
-          <span class="tag">Romance</span>
-          <span class="tag">Slice of life</span>  
-          <span class="tag">SFW with ecchi</span> 
-          <span class="tag">Comedy</span><br><br>
-          <b>STATUS:</b> Ongoing<br>
-        </p>
-      </div>      
-    </a>
-
-    <a href="NOOB/protect_the_noob" class="box" id="comic2">
-      <div class="containercover">
-        <img src="IMAGES/2.png" alt="Protectthenoob">
     </div>
-      <div class="letras">
-        <h2>We must protect the noob! (ENG)</h2>
-      <p data-section="text" data-value="p2">
-        It is not advisable to fall in love in a battle royale.<br><br>
-        <span class="tag">SFW</span>
-        <span class="tag">Adventure</span>  
-        <span class="tag">Shounen</span> 
-        <span class="tag">Romance</span><br><br>
-        <b>STATUS:</b> Need funds
-      </p>
-    </div>
-  </a>
 
-  <a href="https://tapas.io/episode/1138924" class="box" id="comic3">
-      <div class="containercover">
-        <img src="IMAGES/3.png" alt="PattyxJuly">
-      </div>
-      <div class="letras">
-        <h2>Somebody to Love (ESP)</h2>
-      <p data-section="text" data-value="p3">A teacher with bad luck runs into a very problematic student.<br><br>
-        <span class="tag">NSFW</span>
-        <span class="tag">Yuri</span>  
-        <span class="tag">Hentai</span> 
-        <span class="tag">Romance</span><br><br>
-        <b>STATUS:</b> Need funds
-      </p>
-      </div>
-    </a>
-
-    <a href="stillalone/SAproject" class="box" id="comic3">
-      <div class="containercover">
-        <img src="IMAGES/4.png" alt="SA">
-      </div>
-      <div class="letras">
-        <h2>Still Alone (ENG)</h2>
-      <p data-section="text" data-value="p3">Yuri Vampire harem<br><br>
-        <span class="tag">SFW with ecchi</span>
-        <span class="tag">Yuri</span>  
-        <span class="tag">Extra Hentai</span> 
-        <span class="tag">Action</span><br><br><b>STATUS:</b> very EARLY<br>pre-production<br><br>Need even more Funds.
-      </p>
-      </div>
-    </a>
-</div>
-
-<section class="minis"> 
-      <div class="containercover"> 
-        <img src="IMAGES/minis.png" alt="">
-      </div>
-      <div class="letras">
-      <h2 class="MiniHHH">HENTAI MINI COMICS</h2>
-      <p>(ENGLISH ONLY)<br><b>MY OWN</b> Random <strong>HENTAI</strong> shorts of 5, 6, 10 pages, in between:<br><br>
-        <span class="tag">FUTANARI</span>  
-        <span class="tag">YURI</span> 
-        <span class="tag">MALE X FEMALE</span>
-        <span class="tag">ETC</span><br><br><b>STATUS:</b> Ongoing for <b>FREE</b> on X/TWITTER.<br>Early access, texteless versions and <STRONG>EXCLUSIVE</STRONG> pages on my <a href="https://www.patreon.com/ayayany"><b>PATREON</b></a> and <a href="https://subscribestar.adult/ayayany"><b>SUBSCRIBESTAR</b></a></p>
-      <a href="MINICOMICS/minis" class="enter">ENTER</a>
-
+    <aside id="background">
+      <div class="slide0">slide0</div>
+      <div class="slide1">slide1</div>
+      <div class="slide2">slide2</div>
+      <div class="slide3">slide3</div>
+    </aside>
+    <img class="fondito" src="bg3.jpg" alt="Background">
   </section>
-    <!--
-  <div class="erotic">
-    <h1>EROTIC FRIDAYS</h1>
-    <img src="IMAGES/logoeroticfridays.jpg" alt="">
-    <p><b>FREE</b> RAFFLES EVERY 2 FRIDAYS ON <a href="https://x.com/Aya_Yany"><b>TWITTER</b></a></p>
-  </div>
-    <div class="comisiones">
-      <div class="titlecommi">
-      <h1>Commissioned works<br>[ENGLISH ONLY]</h1>
-      
+
+  <main class="Comics">
+    <section id="my-webcomics" class="mywebcomics">
+      <h1>My own webcomics</h1>
+      <p>The Following comics in this section are made in my spare time and are totally <b>FREE</b>.
+      If you want to support me to make more, you can do it for <b>only 1 dollar monthly</b>
+      via <a href="https://www.patreon.com/ayayany"><b>PATREON</b></a></p>
+    </section>
+
+    <div class="boxcomic">
+      <a href="MAKOTADAS/capitulos" class="box" id="comic1">
+        <div class="containercover">
+          <img src="IMAGES/1.png" alt="makotadas">
+        </div>
+        <div class="letras">
+          <h2>Makotadas(ESP)</h2>
+          <p data-section="text" data-value="p1">
+            A couple of broken hearts will find themselves in a very unusual situation.<br><br>
+            <span class="tag">Romance</span>
+            <span class="tag">Slice of life</span>
+            <span class="tag">SFW with ecchi</span>
+            <span class="tag">Comedy</span><br><br>
+            <b>STATUS:</b> Ongoing<br>
+          </p>
+        </div>
+      </a>
+
+      <a href="NOOB/protect_the_noob" class="box" id="comic2">
+        <div class="containercover">
+          <img src="IMAGES/2.png" alt="Protectthenoob">
+        </div>
+        <div class="letras">
+          <h2>We must protect the noob! (ENG)</h2>
+          <p data-section="text" data-value="p2">
+            It is not advisable to fall in love in a battle royale.<br><br>
+            <span class="tag">SFW</span>
+            <span class="tag">Adventure</span>
+            <span class="tag">Shounen</span>
+            <span class="tag">Romance</span><br><br>
+            <b>STATUS:</b> Need funds
+          </p>
+        </div>
+      </a>
+
+      <a href="https://tapas.io/episode/1138924" class="box" id="comic3">
+        <div class="containercover">
+          <img src="IMAGES/3.png" alt="PattyxJuly">
+        </div>
+        <div class="letras">
+          <h2>Somebody to Love (ESP)</h2>
+          <p data-section="text" data-value="p3">A teacher with bad luck runs into a very problematic student.<br><br>
+            <span class="tag">NSFW</span>
+            <span class="tag">Yuri</span>
+            <span class="tag">Hentai</span>
+            <span class="tag">Romance</span><br><br>
+            <b>STATUS:</b> Need funds
+          </p>
+        </div>
+      </a>
+
+      <a href="stillalone/SAproject" class="box" id="comic4">
+        <div class="containercover">
+          <img src="IMAGES/4.png" alt="SA">
+        </div>
+        <div class="letras">
+          <h2>Still Alone (ENG)</h2>
+          <p data-section="text" data-value="p4">Yuri Vampire harem<br><br>
+            <span class="tag">SFW with ecchi</span>
+            <span class="tag">Yuri</span>
+            <span class="tag">Extra Hentai</span>
+            <span class="tag">Action</span><br><br><b>STATUS:</b> very EARLY<br>pre-production<br><br>Need even more Funds.
+          </p>
+        </div>
+      </a>
     </div>
-  -->
-</div>
-<div class="comisiones">
-  <div class="titlecommi">
-  <h1>Commissioned works</h1>
-  <p>[ENGLISH ONLY]<br><br>This section contains comics made for my current clients,<br> some of them are <strong>FREE</strong> others are available via<strong> STORE</strong> or <strong>SUBSCRIPTION</strong>.</p>
-</div>
 
-  <div class="boxcomisiones">
+    <section id="minis" class="minis">
+      <div class="containercover">
+        <img src="IMAGES/minis.png" alt="Mini comics cover">
+      </div>
+      <div class="letras">
+        <h2 class="MiniHHH">HENTAI MINI COMICS</h2>
+        <p>(ENGLISH ONLY)<br><b>MY OWN</b> Random <strong>HENTAI</strong> shorts of 5, 6, 10 pages, in between:<br><br>
+          <span class="tag">FUTANARI</span>
+          <span class="tag">YURI</span>
+          <span class="tag">MALE X FEMALE</span>
+          <span class="tag">ETC</span><br><br><b>STATUS:</b> Ongoing for <b>FREE</b> on X/TWITTER.<br>Early access, textless versions and <strong>EXCLUSIVE</strong> pages on my <a href="https://www.patreon.com/ayayany"><b>PATREON</b></a> and <a href="https://subscribestar.adult/ayayany"><b>SUBSCRIBESTAR</b></a></p>
+        <a href="MINICOMICS/minis" class="enter">ENTER</a>
+      </div>
+    </section>
 
-    <a href="http://www.sexyversecomics.com/deviants/nsfw-webcomic/comic/were-not-related-chapter-1-cover/" class="combox" id="commi">
-      <div class="containercover"> 
-         <img src="IMAGES/deviantsnr.jpg" alt="sexyverse">
+    <section id="commissioned-works" class="comisiones">
+      <div class="titlecommi">
+        <h1>Commissioned works</h1>
+        <p>[ENGLISH ONLY]<br><br>This section contains comics made for my current clients,<br> some of them are <strong>FREE</strong> others are available via <strong>STORE</strong> or <strong>SUBSCRIPTION</strong>.</p>
       </div>
-      <div class="letras">
-        <h2>SEXYVERSE<BR>COMICS</h2>
-        <p data-section="text" data-value="p1">
-         Various hentai <b>FREE</b> webcomics.<br><br>
-          <span class="tag">Hentai</span>
-          <span class="tag">Futanari</span>  
-          <span class="tag">Age gap</span> 
-          <span class="tag">Milfs</span><br><br>
-        </p>
-      </div>
-    </a>
 
-    
-    <a href="https://www.nytecomics.com" class="combox" id="commi">
-      <div class="containercover"> 
-         <img src="IMAGES/nyte.jpg" alt="nyte">
-      </div>
-      <div class="letras">
-        <h2>NYTE<BR>COMICS</h2>
-        <p data-section="text" data-value="p1">
-         Vore webcomic <b>store</b><br><br>
-          <span class="tag">Vore</span>
-          <span class="tag">Hentai</span>  
-          <span class="tag">Yuri</span> 
-          <br><br>
-        </p>
-      </div>
-    </a>
-    
-    
-    <a href="https://vaygren.com" class="combox" id="commi">
-      <div class="containercover"> 
-         <img src="IMAGES/vaygren.jpg" alt="vaygren">
-      </div>
-      <div class="letras">
-        <h2>VAYGREN</h2>
-        <p data-section="text" data-value="p1">
-         Futanari animations, games and webcomics <b>subscription</b> website. <br><br>
-          <span class="tag">Futanari</span>
-          <span class="tag">Futa on female</span>  
-          <span class="tag">Yuri</span>
-          <span class="tag">Hentai</span> 
-          <br><br>
-        </p>
-      </div>
-    </a>
+      <div class="boxcomisiones">
+        <a href="http://www.sexyversecomics.com/deviants/nsfw-webcomic/comic/were-not-related-chapter-1-cover/" class="combox">
+          <div class="containercover">
+            <img src="IMAGES/deviantsnr.jpg" alt="sexyverse">
+          </div>
+          <div class="letras">
+            <h2>SEXYVERSE<br>COMICS</h2>
+            <p data-section="text" data-value="c1">
+              Various hentai <b>FREE</b> webcomics.<br><br>
+              <span class="tag">Hentai</span>
+              <span class="tag">Futanari</span>
+              <span class="tag">Age gap</span>
+              <span class="tag">Milfs</span><br><br>
+            </p>
+          </div>
+        </a>
 
-    <a href="https://evangelion.xxx/" class="combox" id="commi">
-      <div class="containercover"> 
-         <img src="IMAGES/ASUKA COVER.png" alt="evangelion">
-      </div>
-      <div class="letras">
-        <h2>EVANGELION<BR>XXX</h2>
-        <p data-section="text" data-value="p1">
-         EVANGELION related doujins <b>FREE</b> website. <br><br>
-          <span class="tag">Futanari</span>
-          <span class="tag">Futa on Female</span>  
-          <span class="tag">Male x female(soon)</span>
-          <span class="tag">Hentai</span> 
-          <br><br>
-        </p>
-      </div>
-    </a>
-    
-        <a href="" class="combox" id="commi">
-      <div class="containercover"> 
-         <img src="IMAGES/comingsoon.png" alt="VampYou">
-      </div>
-      <div class="letras">
-        <h2>V _ _ _<BR>Y _ _</h2>
-        <p data-section="text" data-value="p1">
-         Vampire webcomics and games <b>subscription</b> website. <br><br>
-          <span class="tag">Vampires</span>
-          <span class="tag">Female transformation</span>  
-          <span class="tag">Yuri</span>
-          <span class="tag">Hentai</span> 
-          <br><br>
-        </p>
-      </div>
-    </a>
+        <a href="https://www.nytecomics.com" class="combox">
+          <div class="containercover">
+            <img src="IMAGES/nyte.jpg" alt="nyte">
+          </div>
+          <div class="letras">
+            <h2>NYTE<br>COMICS</h2>
+            <p data-section="text" data-value="c2">
+              Vore webcomic <b>store</b><br><br>
+              <span class="tag">Vore</span>
+              <span class="tag">Hentai</span>
+              <span class="tag">Yuri</span>
+              <br><br>
+            </p>
+          </div>
+        </a>
 
-        <a href="https://beyondthecoven.com" class="combox" id="commi">
-      <div class="containercover"> 
-         <img src="IMAGES/beyondthecoven.png" alt="beyondthecoven">
+        <a href="https://vaygren.com" class="combox">
+          <div class="containercover">
+            <img src="IMAGES/vaygren.jpg" alt="vaygren">
+          </div>
+          <div class="letras">
+            <h2>VAYGREN</h2>
+            <p data-section="text" data-value="c3">
+              Futanari animations, games and webcomics <b>subscription</b> website.<br><br>
+              <span class="tag">Futanari</span>
+              <span class="tag">Futa on female</span>
+              <span class="tag">Yuri</span>
+              <span class="tag">Hentai</span>
+              <br><br>
+            </p>
+          </div>
+        </a>
+
+        <a href="https://evangelion.xxx/" class="combox">
+          <div class="containercover">
+            <img src="IMAGES/ASUKA COVER.png" alt="evangelion">
+          </div>
+          <div class="letras">
+            <h2>EVANGELION<br>XXX</h2>
+            <p data-section="text" data-value="c4">
+              EVANGELION related doujins <b>FREE</b> website.<br><br>
+              <span class="tag">Futanari</span>
+              <span class="tag">Futa on Female</span>
+              <span class="tag">Male x female(soon)</span>
+              <span class="tag">Hentai</span>
+              <br><br>
+            </p>
+          </div>
+        </a>
+
+        <a href="#" class="combox">
+          <div class="containercover">
+            <img src="https://github.com/AyaYany/Ayaimgcom/blob/main/2026/x%20(7).webp?raw=true" alt="VampYou">
+          </div>
+          <div class="letras">
+            <h2>VAMPLUST<br>(Vampyou)</h2>
+            <p data-section="text" data-value="c5">
+              Vampire webcomics and games <b>subscription</b> website.<br><br>
+              <span class="tag">Vampires</span>
+              <span class="tag">Female transformation</span>
+              <span class="tag">Yuri</span>
+              <span class="tag">Hentai</span>
+              <br><br>
+            </p>
+          </div>
+        </a>
+<!--
+        <a href="https://beyondthecoven.com" class="combox">
+          <div class="containercover">
+            <img src="IMAGES/beyondthecoven.png" alt="beyondthecoven">
+          </div>
+          <div class="letras">
+            <h2>BEYOND THE<br>COVEN</h2>
+            <p data-section="text" data-value="c6">
+              Vampire webcomics and games <b>subscription</b> website.<br><br>
+              <span class="tag">Vampires</span>
+              <span class="tag">Female transformation</span>
+              <span class="tag">Yuri</span>
+              <span class="tag">Hentai</span>
+              <br><br>
+            </p>
+          </div>
+        </a>-->
       </div>
-      <div class="letras">
-        <h2>BEYOND THE<BR>COVEN</h2>
-        <p data-section="text" data-value="p1">
-         Vampire webcomics and games <b>subscription</b> website. <br><br>
-          <span class="tag">Vampires</span>
-          <span class="tag">Female transformation</span>  
-          <span class="tag">Yuri</span>
-          <span class="tag">Hentai</span> 
-          <br><br>
-        </p>
-      </div>
-    </a>
-    
-    
-  </div>  
+    </section>
   </main>
+
   <footer>
     <p>Don't forget, if you like my comics, feel free to support me via:</p>
     <div class="alFinal">
-   
-          <a href="https://www.patreon.com/ayayany"><img src="svg/patreon.svg">Patreon</a>
-          <a href="https://subscribestar.adult/ayayany"><img src="svg/ss_logomark.png">SuscribeStar</a>
-          
-      
+      <a href="https://www.patreon.com/ayayany"><img src="svg/patreon.svg" alt="Patreon">Patreon</a>
+      <a href="https://subscribestar.adult/ayayany"><img src="svg/ss_logomark.png" alt="SubscribeStar">SubscribeStar</a>
     </div>
     <div class="fondoBotones">
-      <img src="botoncitos.png" alt="botoncitos"> 
+      <img src="botoncitos.png" alt="botoncitos">
     </div>
-    <p>Copyright © Aya Yany 2025</p>
+    <p>Copyright © Aya Yany 2027</p>
   </footer>
+
+  <script src="pagprincipal.js" defer></script>
 </body>
-
 </html>
-
